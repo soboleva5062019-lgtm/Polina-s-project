@@ -109,6 +109,7 @@ body {
   border-radius: 50% 50% 0 0;
 }
 .text-container{
+  margin: 0 auto;
   margin-bottom: 24px;
 }
 
@@ -174,7 +175,7 @@ background: #fff;
   background:rgba(101, 226, 252, 0.1);;
 }
 
-.picture-container{
+.card .picture-container{
 border: 4px solid rgba(11, 212, 252, 0.823);
 width: 128px;
 height: 128px; 
@@ -207,7 +208,7 @@ color: #005482;
   padding: 64px 32px;
  }
 
- depths-container {
+ .depths-container{
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -240,6 +241,7 @@ color: #005482;
 
 .fish-information-card{
   display: flex;
+  align-items: center;
   column-gap: 48px;
 border: 1px solid rgba(103, 186, 253, 0.2);
 border-radius: 48px;
@@ -279,5 +281,58 @@ background: linear-gradient(135deg, rgba(103, 186, 253, 0.2) 0%, #eff8fe 100%);
 
 
 .picture-container{
+max-width:587px;
+height: 256px;
+border-radius: 20px;
+overflow: hidden;
+}
 
+.picture-container img{
+width: 100%;
+height: 100%;
+}
+
+.footer {
+  padding: 64px 33px;
+  background: #e8f2f9;
+}
+.footer .container {
+  display: flex;
+  align-items: center;
+}
+.footer-about-project {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  row-gap: 8px;
+  color: #005482;
+  line-height: 1.4;
+}
+
+.about-project-title {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.about-project-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.about-project-copyright {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer-links-list {
+  display: flex;
+  justify-content: space-between;
+  width: 380px;
+}
+
+.list-item {
+  color: rgba(0, 84, 130, 0.7);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
 }
